@@ -61,6 +61,9 @@ export const DATA = {
       "Power Query",
       "DAX",
       "Streamlit",
+      "Dashboard Building",
+      "Data Visualization",
+      "Data Modeling",
     ],
     "Data & Statistics": [
       "Pandas",
@@ -70,6 +73,8 @@ export const DATA = {
       "Logistic Regression",
       "Time-Series Forecasting",
       "Hypothesis Testing",
+      "Data Cleaning",
+      "Exploratory Data Analysis",
     ],
     "Cloud & Data Engineering": [
       "AWS (S3, Lambda, Glue, Redshift, Athena)",

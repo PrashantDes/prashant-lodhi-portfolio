@@ -40,18 +40,18 @@ type Project = {
 export const DATA = {
   name: "Prashant Lodhi",
   initials: "PL",
-  url: "https://prashant-lodhi.vercel.app",
-  location: "Gurgaon, Haryana",
+  url: "https://prashant-lodhi-portfolio.vercel.app",
+  location: "Gurgaon, India (Open to Relocation)",
   locationLink: "https://www.google.com/maps/place/Gurgaon",
   description:
-    "Data Analyst with a scientist's curiosity for patterns. I turn raw transactional data into clean insights, interactive dashboards, and business decisions.",
+    "Data & Analytics Engineer (M.Sc. Biotechnology) building cloud ETL pipelines on AWS, statistical models on 289K+ clinical records, and tested Python/BI decision systems.",
   summary:
-    "I studied Biotechnology, then shifted my focus toward **data analytics** — the parts of science I liked most were always **the numbers and the patterns they revealed.** Since then I've been building a practical toolkit: **Python** for data cleaning and analysis, **SQL** for pulling and shaping data, and **Power BI and Excel** for turning it into dashboards people actually use.\n\nI'm early in my career and **learning in public — building real projects,** working through statistics fundamentals properly, and getting comfortable with the tools analysts use day to day, rather than collecting certificates for their own sake.",
-  availability: "Open to new opportunities",
+    "With an **M.Sc. in Biotechnology**, I bring a research-first, hypothesis-driven approach to **data engineering, clinical/business analytics, and BI systems.** I build end-to-end production-style pipelines using **Python, SQL, AWS (S3, Lambda, Glue/PySpark, Redshift Serverless, Athena), and Power BI (DAX & star-schema modeling)**.\n\nMy work focuses on **verifiable engineering and real-world scale** — from modeling **289,595 ClinicalTrials.gov records** with multivariable logistic regression to automating event-driven AWS ETL pipelines and shipping **CI-tested forecasting applications (132 automated tests, 4.13% WAPE)**.",
+  availability: "Open to Data Analyst, Clinical/RWE Analyst & Analytics Engineer roles",
   highlights:
-    "289K+ records analyzed · 5 business domains modeled · 6 end-to-end projects · 100% reproducible code",
+    "289K+ clinical records modeled · Event-driven AWS ETL (PySpark/Redshift) · 132 CI-tested analytics checks · M.Sc. Biotechnology",
   resumeUrl: "/Prashant_Lodhi_Resume.pdf",
-  workHeading: "Virtual Internship",
+  workHeading: "Experience",
   avatarUrl: "/avatar.avif",
   skills: {
     "Programming Languages": ["Python", "SQL"],
@@ -78,18 +78,22 @@ export const DATA = {
     ],
     "Cloud & Data Engineering": [
       "AWS (S3, Lambda, Glue, Redshift, Athena)",
-      "ETL",
+      "PySpark",
+      "ETL Pipelines",
       "Parquet",
+      "Star Schema",
       "REST APIs",
       "dbt",
-      "Microsoft Fabric",
+      "FastAPI",
     ],
-    "Database & Version Control": [
+    "Database, Testing & Version Control": [
       "MySQL",
       "Amazon Redshift",
+      "SQLite",
+      "Pytest",
       "Git",
       "GitHub",
-      "GitHub Actions",
+      "GitHub Actions (CI)",
     ],
   },
   navbar: [
@@ -150,13 +154,13 @@ export const DATA = {
     {
       company: "AtliQ Technologies",
       href: "https://www.atliq.com/",
-      badges: ["Virtual"],
-      location: "",
+      badges: ["Virtual Project Simulation"],
+      location: "Remote",
       title: "Data Analyst Intern",
       logoUrl: "",
-      period: "4 weeks",
+      period: "Sep 2026 – Oct 2026 (4 weeks)",
       description:
-        "Completed a four-week virtual internship as a Data Analyst Intern at AtliQ Technologies.\nPerformed data cleaning, data validation, and reporting tasks.\nWorked on client handling tasks in the insurance domain.\nExperience letter issued on October 16, 2026.",
+        "Built a 3-page Power BI executive dashboard for an insurance portfolio (INR 989M total revenue, 27K+ customers) on a validated 5-table star schema with handoff documentation.\nSurfaced an 85% month-over-month revenue surge and 82.3% customer growth tied to India's fiscal year-end tax-saving window across cities, channels, and age segments.",
     },
   ] as WorkExperience[],
   education: [
@@ -172,43 +176,12 @@ export const DATA = {
   ] as Education[],
   projects: [
     {
-      title: "Sales Intelligence Dashboard",
-      href: "https://github.com/PrashantDes/Sales-Intelligence-Dashboard",
-      dates: "Nov 2026",
-      active: true,
-      description:
-        "Deployed Streamlit sales analytics and forecasting app cutting forecast error (WAPE) from 18.68% to 4.13% with Holt-Winters on a chronological holdout. Features Isolation Forest anomaly screening, reconciled SQLite/Python analysis, opt-in AI narrative adapters (Groq, Gemini, Anthropic), and 132 automated tests with CI.",
-      technologies: [
-        "Python",
-        "Streamlit",
-        "Statsmodels",
-        "scikit-learn",
-        "SQL",
-        "Pandas",
-        "GitHub Actions",
-      ],
-      links: [
-        {
-          type: "Live Demo",
-          href: "https://ai-sales-dashboard221.streamlit.app/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/PrashantDes/Sales-Intelligence-Dashboard",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/projects/sales-intelligence-dashboard.png",
-      video: "",
-    },
-    {
       title: "CarePlus Ticket Insights",
       href: "https://github.com/PrashantDes/careplus-ticket-insights",
       dates: "Oct 2026",
       active: true,
       description:
-        "End-to-end event-driven AWS ETL pipeline orchestrating S3, Lambda, and Glue (PySpark) to transform support tickets and application logs into curated Parquet datasets. Loaded into a 4-table Amazon Redshift Serverless star schema, queried with Athena/SQL, and visualized across 2 Power BI dashboards.",
+        "End-to-end event-driven AWS ETL pipeline orchestrating S3, Lambda, and Glue (PySpark) to transform support tickets and application logs into curated Parquet datasets. Loaded into a 4-table Amazon Redshift Serverless star schema via IAM roles, queried with Athena/SQL, and visualized across 2 Power BI dashboards.",
       technologies: [
         "AWS S3",
         "AWS Lambda",
@@ -239,7 +212,7 @@ export const DATA = {
       dates: "Oct 2026",
       active: true,
       description:
-        "Statistical analysis and 6-page Power BI dashboard examining 289,595 ClinicalTrials.gov records (filtered from 606,820 AACT records across 200+ countries) in a 5-table star schema. Used Python ETL, 10-category regex stop-reason classification, and logistic regression showing Phase 1/2 trials carry 85% higher termination odds than Phase 3 (OR 1.85).",
+        "Statistical analysis and 6-page Power BI dashboard examining 289,595 ClinicalTrials.gov records (filtered from 606,820 AACT records across 200+ countries) in a 5-table star schema. Used Python ETL, 10-category regex stop-reason classification, and multivariable logistic regression showing Phase 1/2 trials carry 85% higher termination odds than Phase 3 (OR 1.85, 95% CI 1.73–1.98).",
       technologies: [
         "Python",
         "Power BI",
@@ -247,7 +220,7 @@ export const DATA = {
         "Logistic Regression",
         "Statistics",
         "Pandas",
-        "Data Modeling",
+        "Star Schema",
       ],
       links: [
         {
@@ -262,6 +235,37 @@ export const DATA = {
         },
       ],
       image: "/projects/clinical-trial-termination-analysis.png",
+      video: "",
+    },
+    {
+      title: "Sales Intelligence Dashboard",
+      href: "https://github.com/PrashantDes/Sales-Intelligence-Dashboard",
+      dates: "Nov 2026",
+      active: true,
+      description:
+        "Deployed Streamlit sales analytics and forecasting app cutting forecast error (WAPE) from 18.68% to 4.13% with Holt-Winters on a chronological holdout. Features Isolation Forest anomaly screening, reconciled SQLite/Python checks, opt-in AI narrative adapters (Groq, Gemini, Anthropic) with deterministic fallbacks, and 132 automated tests with GitHub Actions CI.",
+      technologies: [
+        "Python",
+        "Streamlit",
+        "Statsmodels",
+        "scikit-learn",
+        "SQL",
+        "Pytest",
+        "GitHub Actions",
+      ],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://ai-sales-dashboard221.streamlit.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/PrashantDes/Sales-Intelligence-Dashboard",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/projects/sales-intelligence-dashboard.png",
       video: "",
     },
     {

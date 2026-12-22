@@ -44,10 +44,10 @@ export const DATA = {
   location: "Gurgaon, India (Open to Relocation)",
   locationLink: "https://www.google.com/maps/place/Gurgaon",
   description:
-    "Data & Analytics Engineer (M.Sc. Biotechnology) building cloud ETL pipelines on AWS, statistical models on 289K+ clinical records, and tested Python/BI decision systems.",
+    "Data & Analytics Engineer building cloud ETL pipelines on AWS, statistical models on 289K+ clinical records, and tested Python/BI decision systems.",
   summary:
     "With an **M.Sc. in Biotechnology**, I bring a research-first, hypothesis-driven approach to **data engineering, clinical/business analytics, and BI systems.** I build end-to-end production-style pipelines using **Python, SQL, AWS (S3, Lambda, Glue/PySpark, Redshift Serverless, Athena), and Power BI (DAX & star-schema modeling)**.\n\nMy work focuses on **verifiable engineering and real-world scale** — from modeling **289,595 ClinicalTrials.gov records** with multivariable logistic regression to automating event-driven AWS ETL pipelines and shipping **CI-tested forecasting applications (132 automated tests, 4.13% WAPE)**.",
-  availability: "Open to Data Analyst, Clinical/RWE Analyst & Analytics Engineer roles",
+  availability: "Open to new opportunities",
   highlights:
     "289K+ clinical records modeled · Event-driven AWS ETL (PySpark/Redshift) · 132 CI-tested analytics checks · M.Sc. Biotechnology",
   resumeUrl: "/Prashant_Lodhi_Resume.pdf",
